@@ -1,0 +1,9 @@
+1 - MemoryGame
+
+X - Adicionar botões de voltar para a última página
+X - Criar função que chame toggleFlip duas vezes mostrando o verso por 2s
+X - Componetizar o que for possível;
+X - Criar página inicial decente (3 botões: jogar / configurações / scoreboard)
+X - Finalizar tela de ScoreBoard
+X - Adicionar mais dinâmicas de jogo com base na dificuldade
+X - Rever responsividade em TODAS AS PÁGINAS;
